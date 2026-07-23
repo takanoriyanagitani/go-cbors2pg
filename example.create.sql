@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS test4cbors2pg (
+	devid UUID NOT NULL,
+	subid BIGINT NOT NULL,
+	dtime TIMESTAMP WITH TIME ZONE NOT NULL,
+	vals1 REAL[] NULL,
+	vals2 REAL[] NULL,
+	vals3 REAL[] NULL
+)
